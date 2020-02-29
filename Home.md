@@ -9,3 +9,5 @@ ps -aux
 - `x`：显示所有进程
 # linux 2.6.20 
 curl -O https://mirrors.edge.kernel.org/pub/linux/kernel/v2.6/linux-2.6.0.tar.bz2
+- tar   -jxvf    linux-2.6.0.tar.bz2
+- cd linux-2.6.0
